@@ -1,0 +1,7 @@
+Metric,Value
+Total Transactions,284807.0
+Fraud Transactions,492.0
+Legitimate Transactions,284315.0
+Fraud Percentage,0.1727
+Total Fraud Amount,60127.97
+Average Fraud Amount,122.21
