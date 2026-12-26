@@ -89,6 +89,7 @@ EDA activities included:
 **Notable exploratory features:** `V14`, `V12`, `V10`, `V17`, and `V16`.
 
 ## Power BI Dashboard
+
 Two interactive report pages translate the analysis into a business-readable experience:
 
 ### Page 1: Fraud Overview
@@ -103,12 +104,6 @@ Two interactive report pages translate the analysis into a business-readable exp
 - Fraud-versus-legitimate amount comparison
 - Transaction amount versus elapsed-time patterns
 - Interactive filtering by class, amount range, and time range
-
-
-<!-- After adding screenshots to assets/, uncomment these lines:
-![Fraud Overview dashboard](assets/fraud-overview.png)
-![Fraud Pattern Analysis dashboard](assets/fraud-pattern-analysis.png)
--->
 
 ## Machine Learning Approach
 
@@ -156,18 +151,16 @@ The source report transcribes the following results from a terminal screenshot. 
 
 Suggested repository layout (adapt paths to the files actually committed):
 
-text
+```text
 credit-card-fraud-analytics/
 ├── README.md
 ├── sql/                 # PostgreSQL queries
 ├── notebooks/           # EDA and modelling notebooks
-├── powerbi/             # PBIX or PBIT report
+├── powerbi/             # PBIT report
 ├── assets/              # Dashboard screenshots and charts
 ├── reports/             # Sanitized project report
 └── requirements.txt     # Python dependencies, when available
 ```
-
-**To reproduce:** Obtain the authorized dataset, run the SQL scripts against a local PostgreSQL table, run the EDA and modelling notebooks with pinned dependencies, and connect the Power BI report to the appropriate local data source. The reference report does **not** specify exact file paths, package versions, table DDL, or executable commands; add these from the actual repository rather than assuming they exist.
 
 ## Limitations and Next Improvements
 
@@ -180,8 +173,6 @@ credit-card-fraud-analytics/
 ## Project Takeaway
 
 This project demonstrates an end-to-end fraud analytics workflow: **SQL investigation → Python EDA → Power BI communication → imbalanced machine learning evaluation → risk-aware business recommendations**. Its value lies not only in model scores but also in translating highly imbalanced transaction data into defensible analysis and decision-support insights.
-
----
 
 **Author:** Raghuvendra Shrivastav  
 **Focus:** Data Analytics · Business Intelligence · Fraud Analytics · Machine Learning  
