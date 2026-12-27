@@ -157,16 +157,3 @@ credit-card-fraud-analytics/
 ├── assets/              # Dashboard screenshots and charts
 ├── reports/             # Sanitized project report
 └── requirements.txt     # Python dependencies, when available
-```
-
-## Limitations and Next Improvements
-
-- Public benchmark data may not represent current fraud patterns or real-world fraud prevalence.
-- No actual timestamps, merchant, customer, location, or device fields are available.
-- The random stratified split does not measure future-period generalization.
-- The model comparison requires a **clean rerun** with one column per metric and saved confusion matrices.
-- Further work: threshold tuning, calibration, chronological validation, cross-validation, and exporting exact feature-importance values.
-
-## Project Takeaway
-
-This project demonstrates an end-to-end fraud analytics workflow: **SQL investigation → Python EDA → Power BI communication → imbalanced machine learning evaluation → risk-aware business recommendations**. Its value lies not only in model scores but also in translating highly imbalanced transaction data into defensible analysis and decision-support insights.
