@@ -149,9 +149,6 @@ The source report transcribes the following results from a terminal screenshot. 
 
 ## Reproducibility and Project Files
 
-Suggested repository layout (adapt paths to the files actually committed):
-
-```text
 credit-card-fraud-analytics/
 ├── README.md
 ├── sql/                 # PostgreSQL queries
@@ -173,7 +170,3 @@ credit-card-fraud-analytics/
 ## Project Takeaway
 
 This project demonstrates an end-to-end fraud analytics workflow: **SQL investigation → Python EDA → Power BI communication → imbalanced machine learning evaluation → risk-aware business recommendations**. Its value lies not only in model scores but also in translating highly imbalanced transaction data into defensible analysis and decision-support insights.
-
-**Author:** Raghuvendra Shrivastav  
-**Focus:** Data Analytics · Business Intelligence · Fraud Analytics · Machine Learning  
-**Reference:** *Credit Card Analysis Report.docx* (project analysis report supplied by the author).
